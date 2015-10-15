@@ -4,7 +4,7 @@ quartz-wm is the window manager used by XQuartz to bring an OS X-like experience
 
 ## OSS ##
 
-quartz-wm was release by Apple under the terms of the [Apple Public Source License Version 2](http://www.opensource.apple.com/license/apsl) in December 2011 including git history covering recent changes.  A small portion of quartz-wm remains binary-only, and Apple has committed to providing updates to this interface to address bugs and support future versions of the OS.
+quartz-wm was release by Apple under the terms of the [Apple Public Source License Version 2](http://www.opensource.apple.com/license/apsl) in December 2011 including git history covering recent changes.  A small portion of quartz-wm has been released binary-only for use by older OS versions.  The functionality provided by this binary has been merged into libXplugin on newer versions of OS X.
 
 ## Source Releases ##
 
