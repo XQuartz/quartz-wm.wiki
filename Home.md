@@ -22,7 +22,7 @@ quartz-wm was release by Apple under the terms of the [Apple Public Source Licen
 
 You can check out and build the latest sources with:
 <pre>
-git clone https://github.com/jeremyhu/quartz-wm.git
+git clone https://github.com/XQuartz/quartz-wm.git
 cd quartz-wm
 ACLOCAL="aclocal -I /opt/X11/share/aclocal" autoreconf -fvi
 PKG_CONFIG_PATH=/opt/X11/share/pkgconfig:/opt/X11/lib/pkgconfig ./configure --prefix=/opt/X11
